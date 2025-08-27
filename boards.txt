@@ -1,0 +1,32 @@
+# See: http://code.google.com/p/arduino/wiki/Platforms
+
+menu.cpu=Processor
+
+## FPB-RL78L23 Description
+l23-fpb-100p.name=FPB-RL78L23
+l23-fpb-100p.upload.tool=rl78flash
+l23-fpb-100p.upload.protocol=rl78
+l23-fpb-100p.upload.maximum_size=524288
+l23-fpb-100p.upload.maximum_data_size=32768
+l23-fpb-100p.upload.speed=115200
+
+l23-fpb-100p.bootloader.tool=
+l23-fpb-100p.bootloader.low_fuses=
+l23-fpb-100p.bootloader.high_fuses=
+l23-fpb-100p.bootloader.extended_fuses=
+l23-fpb-100p.bootloader.unlock_bits=
+l23-fpb-100p.bootloader.lock_bits=
+l23-fpb-100p.bootloader.file=
+
+l23-fpb-100p.build.mcu=rl78
+l23-fpb-100p.build.f_cpu=32000000L
+l23-fpb-100p.build.board=RL78L23_FPB
+l23-fpb-100p.build.core=rl78l23
+########## TSSR changed ##########
+l23-fpb-100p.build.ldscript=variants/l23-fpb-100p/linker_scripts/linker_script.ld
+########## TSSR changed ##########
+l23-fpb-100p.build.variant=l23-fpb-100p
+l23-fpb-100p.build.extra_flags=-DGRPROT
+
+##############################################################
+#<EOF>
